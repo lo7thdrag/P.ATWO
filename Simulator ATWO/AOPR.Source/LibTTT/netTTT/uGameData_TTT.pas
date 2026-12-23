@@ -2295,6 +2295,11 @@ const
       CORD_HEADING_FORMATION = 35;
 
       CORD_SET_HEADING = 36;
+      {$REGION 'FAIZAL'}
+      CORD_SET_SPEED = 37;    //untuk set speed secara instan
+      CORD_SET_ALTITUDE = 38; //untuk set altitude secara instan
+      {$ENDREGION}
+      
 
   //----------------------------------------------------------------------------
     CORD_ID_ACTIVATION  = 2;

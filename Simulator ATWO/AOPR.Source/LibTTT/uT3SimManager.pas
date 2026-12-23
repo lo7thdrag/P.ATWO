@@ -2879,6 +2879,28 @@ begin
             TT3Vehicle(p).Heading := rec^.OrderParam;
           end;
         end;
+        {$REGION 'FAIZAL'}
+        CORD_SET_SPEED : //untuk set speed secara instan
+        begin
+          if p is TT3Vehicle then
+          begin
+            TT3Vehicle(p).OrderedSpeed := rec^.OrderParam;
+            TT3Vehicle(p).Speed := rec^.OrderParam;
+            TT3Vehicle(p).TempSpeed := rec^.OrderParam;
+          end;
+        end;
+        CORD_SET_ALTITUDE : //untuk set altitude secara instan
+        begin
+          if p is TT3Vehicle then
+          begin
+            TT3Vehicle(p).OrderedAltitude := rec^.OrderParam;
+            TT3Vehicle(p).Altitude        := rec^.OrderParam;
+
+            EventManager.OnPlatformOrderedControlChange(rec^.OrderID, CORD_TYPE_ALTITUDE,
+              rec^.PlatfomID, rec^.OrderParam);
+          end;
+        end;
+        {$ENDREGION}
         CORD_TYPE_COURSE :
         begin
           if p is TT3NonRealVehicle then

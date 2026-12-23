@@ -4518,7 +4518,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
       end
       object cbSetScale: TComboBox
         Left = 193
-        Top = 0
+        Top = 5
         Width = 76
         Height = 24
         Hint = 'Select Scale'
@@ -4750,7 +4750,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
       end
       object cbAssumeControl: TComboBox
         Left = 970
-        Top = 0
+        Top = 5
         Width = 195
         Height = 24
         Hint = 'Platform Select (for control)'
@@ -4940,8 +4940,17 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         ImageIndex = 57
         OnClick = acticalInfoSet1Click
       end
-      object btnSeparator10: TToolButton
+      object btnMoveByCoord: TButton
         Left = 611
+        Top = 42
+        Width = 75
+        Height = 34
+        Caption = 'MBC'
+        TabOrder = 2
+        OnClick = btnMoveByCoordClick
+      end
+      object btnSeparator10: TToolButton
+        Left = 686
         Top = 42
         Width = 8
         Caption = 'btnSeparator10'
@@ -4949,7 +4958,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Style = tbsSeparator
       end
       object btnSelectPlatform: TToolButton
-        Left = 619
+        Left = 694
         Top = 42
         Hint = 'Select Map / Platform'
         AllowAllUp = True
@@ -4960,10 +4969,9 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         OnClick = btnSelectPlatformClick
       end
       object btnToolBtnSlide: TToolButton
-        Left = 654
+        Left = 729
         Top = 42
         Hint = 'Tactical / Tote Display'
-        Enabled = False
         ImageIndex = 45
         OnClick = btnToolBtnSlideClick
       end
@@ -4979,7 +4987,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         OnClick = btnComClick
       end
       object btn6: TToolButton
-        Left = 724
+        Left = 799
         Top = 42
         Hint = 'Add Data Link'
         Caption = 'btn6'
@@ -4988,7 +4996,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btn7: TToolButton
-        Left = 759
+        Left = 834
         Top = 42
         Hint = 'Remove Data Link'
         Caption = 'btn7'
@@ -4997,7 +5005,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnTransferSonobuoy: TToolButton
-        Left = 794
+        Left = 869
         Top = 42
         Hint = 'Transfer Sonobuoy'
         Caption = 'btnTransferSonobuoy'
@@ -5006,7 +5014,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnRemoveSonobuoy: TToolButton
-        Left = 829
+        Left = 904
         Top = 42
         Hint = 'Remove Sonobuoy'
         Caption = 'btnRemoveSonobuoy'
@@ -5015,7 +5023,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnAnnotate: TToolButton
-        Left = 864
+        Left = 939
         Top = 42
         Hint = 'Annotate'
         Caption = 'btnAnnotate'
@@ -5024,10 +5032,11 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnContents: TToolButton
-        Left = 899
+        Left = 974
         Top = 42
         Hint = 'Contents'
         Caption = 'btnContents'
+        Enabled = False
         ImageIndex = 30
         Visible = False
       end
@@ -5041,7 +5050,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         OnClick = btnMergeClick
       end
       object btnSplit: TToolButton
-        Left = 969
+        Left = 1044
         Top = 42
         Hint = 'Split'
         Caption = 'btnSplit'
@@ -5050,7 +5059,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         OnClick = btnSplitClick
       end
       object btnhelp: TToolButton
-        Left = 1004
+        Left = 1079
         Top = 42
         Hint = 'Help'
         Caption = 'btnhelp'
@@ -5058,7 +5067,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnSeparator1: TToolButton
-        Left = 1039
+        Left = 1114
         Top = 42
         Width = 8
         Caption = 'btnSeparator1'
@@ -5067,7 +5076,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnSeparator11: TToolButton
-        Left = 1047
+        Left = 1122
         Top = 42
         Width = 8
         Caption = 'btnSeparator11'
@@ -5076,7 +5085,7 @@ object frmTacticalDisplay: TfrmTacticalDisplay
         Visible = False
       end
       object btnSs: TToolButton
-        Left = 1055
+        Left = 1130
         Top = 42
         Caption = 'btnSs'
         ImageIndex = 79

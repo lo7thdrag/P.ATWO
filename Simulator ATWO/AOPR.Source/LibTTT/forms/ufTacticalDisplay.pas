@@ -721,6 +721,7 @@ type
     btnRuller: TToolButton;
     lbl2: TLabel;
     lbl3: TLabel;
+    btnMoveByCoord: TButton;
 
 //    ToolBtnComm: TToolButton;
 
@@ -1173,6 +1174,7 @@ type
     procedure fmWeapon1EdtWHSalvoKeyPress(Sender: TObject; var Key: Char);
     procedure fmWeapon1EdtWHSeekerRangeKeyPress(Sender: TObject; var Key: Char);
     procedure fmWeapon1btnWHDefaultSeekerRangeClick(Sender: TObject);
+    procedure btnMoveByCoordClick(Sender: TObject);
 
   private
     { Private declarations }
@@ -1366,7 +1368,7 @@ uses
   ufrmGuidance, ufrmRadar, ufrmWeapon, ufrmLogistic, ufrmEMCON, ufrmFireControl,
   ufrmC, ufrmPlatformTools, ufrmGeneraPfTools, ufDeployMine,
   uBrowseMap, uRuler, uObjectVisuals, uDrawStrategi, uMainPlottingShape, uSaveAsPlotting, newClassASTT,
-  uDBAsset_Deploy, uDBAsset_Cubicle, uSaveAsOverlay;
+  uDBAsset_Deploy, uDBAsset_Cubicle, uSaveAsOverlay, uMoveByCoord;
 
 {$R *.dfm}
 
@@ -7357,6 +7359,11 @@ begin
   end;
 
   pForm.Free;
+end;
+
+procedure TfrmTacticalDisplay.btnMoveByCoordClick(Sender: TObject);
+begin
+  frmMoveByCoord.Show;
 end;
 
 procedure TfrmTacticalDisplay.btnHookNextClick(Sender: TObject);
